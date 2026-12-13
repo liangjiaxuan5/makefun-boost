@@ -2,9 +2,9 @@
 
 Entry for [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261213-2000) on [make.fun](https://make.fun/).
 
-[![Built on make.fun](https://make.fun/api/competitions/boost-x-daily-20261213-2000/badge/built-on.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
-[![Competition](https://make.fun/api/competitions/boost-x-daily-20261213-2000/badge/competition.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
-[![Prize pool](https://make.fun/api/competitions/boost-x-daily-20261213-2000/badge/prize-pool.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261213-2000.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![Rank](https://make.fun/badge/boost-x-daily-20261213-2000/liangjiaxuan5/makefun-boost/rank.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![Reward](https://make.fun/badge/boost-x-daily-20261213-2000/liangjiaxuan5/makefun-boost/reward.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
 
 ## What it does
 
